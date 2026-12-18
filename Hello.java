@@ -1,6 +1,6 @@
 public class Hello {
     public static void main(String[] args){
         System.out.println("Hello World");
-        System.out.println("Jenskins free style project done !")
+        System.out.println("Jenskins free style project done !");
     }
 }
